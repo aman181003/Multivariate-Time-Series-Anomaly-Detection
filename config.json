@@ -1,0 +1,11 @@
+{
+  "input_csv": "data/TEP_Train_Test.csv",
+  "output_csv": "data/TEP_Train_Test_scored.csv",
+  "timestamp_col": "Time",
+  "normal_start": "2004-01-01 00:00",
+  "normal_end": "2004-01-05 23:59",
+  "n_components": 0.95,
+  "max_top_features": 7,
+  "min_contrib_percent": 1.0,
+  "topN": 50
+}

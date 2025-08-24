@@ -1,0 +1,51 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual envs & Conda
+.venv/
+venv/
+env/
+.conda/
+conda-meta/
+*.conda
+*.ipynb_checkpoints
+
+# VS Code
+.vscode/
+.history/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+
+# Data: keep only tiny samples; ignore heavy/raw
+data/raw/
+data/interim/
+data/external/
+data/*.zip
+data/*.gz
+data/*.parquet
+data/*.feather
+
+# Outputs: keep key CSVs/figures; ignore if huge
+outputs/*.parquet
+outputs/*.feather
+outputs/*.zip
+
+# Secrets / env
+*.env
+.env*
